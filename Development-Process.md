@@ -1,0 +1,3 @@
+The development process that I followed for this project is based on pull requests. I have two branches `master` and `develop`. I create feature branch from develop branch. Work on a feature and push all the changes to that feature branch.
+
+Then I make a pull request which could be used for code review purpose other than triggering CI github action. Then it is merged with develop branch upon successful code review/pull request in this case. For release I create a new `tag` and push it and launch it.
