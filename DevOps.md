@@ -1,0 +1,1 @@
+As mentioned above I used Github Actions as CI/CD. When the pull request is created for the feature it triggers github action and the feature is deployed to dev/staging environment, for which I used netlify. When I create a new tag with a release verion and push it, it triggers deployment to production. The workflow for CI/CD can be found in `/.github/workflows/` folder.
