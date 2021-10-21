@@ -1,0 +1,1 @@
+I wrote the entire project in components and pages architecture which means there will be separate pages and those pages will contain components. I wrote all the code very readable and easy to follow. I also used `JSDocs` to document the entire code. In addition, I used `create-react-app`'s default `eslint` configuration keep the quality of the code intact.
