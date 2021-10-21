@@ -1,0 +1,1 @@
+The final result is responsive however, you have to reload the page for fullcalendar to be re-rendered in mobile view.
