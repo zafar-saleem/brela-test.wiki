@@ -1,0 +1,1 @@
+I wrote all the reusable components inside `src/components/` folder and they are resused all over the project. We can further add more components in that folder to reusability reasons which also means better scalability.
