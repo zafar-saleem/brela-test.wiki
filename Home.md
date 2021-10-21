@@ -1,4 +1,3 @@
-# Requirements
 Below is the stack I used in this project. Please follow the getting started section in order to make this project run.
 
 # Technological Stack
