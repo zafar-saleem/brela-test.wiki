@@ -1,4 +1,3 @@
-# Getting started
 In order to run this project in the browser successfully, please follow the steps below!
 
 1. Clone this repository.
