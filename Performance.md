@@ -1,0 +1,1 @@
+In terms of performance, as I mentioned I am using create-react-app to build the project for production. So it minifies all the resources which reduces it files sizes which loads faster on the network. Furthermore, I made sure that the code I wrote is optamized by making use of `memo` and `useCallback` hooks.
